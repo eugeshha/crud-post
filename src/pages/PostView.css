@@ -1,0 +1,40 @@
+.post-view-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  width: min(720px, 100%);
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.post-view-meta { margin-bottom: 10px; }
+
+.post-view-content {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.post-view-error-msg {
+  color: #e41e3f;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.post-view-loading,
+.post-view-error {
+  text-align: center;
+  padding: 40px;
+  color: #65676b;
+}
+
+.post-view-error button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f6f7f9;
+  color: #111827;
+}
+
+.App {
+  min-height: 100vh;
+  background-color: transparent;
+}
+
+/* shared centered page (for direct opening without modal background) */
+.post-page {
+  min-height: 100vh;
+  background: transparent;
+  display: grid;
+  place-items: start center;
+  padding: 28px 16px 40px;
+}
+
+.topbar {
+  width: min(720px, 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.link {
+  color: #111827;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  font: inherit;
+  outline: none;
+}
+
+.textarea:focus {
+  border-color: #9ca3af;
+}
+
+.actions-row {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.btn {
+  border: 1px solid #111827;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #0b1220;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #111827;
+}
+
+.btn.ghost:hover {
+  background: rgba(17, 24, 39, 0.05);
+}
+
+.btn.danger {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.btn.danger:hover {
+  background: #991b1b;
+}
+
+.error {
+  color: #b91c1c;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* icon close button (for ✕ in headers) */
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #111827;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.icon-btn:hover {
+  background: #f3f4f6;
+}
+
+.icon-btn:active {
+  background: #e5e7eb;
+}

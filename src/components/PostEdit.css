@@ -1,0 +1,8 @@
+.post-edit-card {
+  width: min(760px, 100%);
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
